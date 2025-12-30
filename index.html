@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio | Desenvolvedor Criativo</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #020617;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        header h1 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .hero {
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #cbd5e1;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: #38bdf8;
+            color: #020617;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: #0f172a;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: none;
+            outline: none;
+        }
+
+        form button {
+            background: #38bdf8;
+            color: #020617;
+            padding: 12px;
+            width: 100%;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Meu Portfólio</h1>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <h2>Olá, eu sou um Criador Digital</h2>
+    <p>Transformo ideias em experiências digitais modernas, criativas e funcionais.</p>
+    <a href="#contato" class="btn">Vamos Trabalhar Juntos</a>
+</section>
+
+<section id="sobre">
+    <h2 class="section-title">Sobre Mim</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        Sou um criador digital apaixonado por tecnologia, design e inovação. 
+        Desenvolvo sites modernos, interfaces elegantes e soluções digitais 
+        que ajudam pessoas e negócios a crescerem online.
+    </p>
+</section>
+
+<section id="servicos">
+    <h2 class="section-title">Serviços</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Sites modernos, rápidos e responsivos para qualquer dispositivo.</p>
+        </div>
+        <div class="card">
+            <h3>Criação de Portfólio</h3>
+            <p>Apresente sua marca pessoal de forma profissional.</p>
+        </div>
+        <div class="card">
+            <h3>Automação & IA</h3>
+            <p>Soluções com inteligência artificial para facilitar seu trabalho.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contato">
+    <h2 class="section-title">Contato</h2>
+    <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu e-mail" required>
+        <textarea rows="5" placeholder="Sua mensagem"></textarea>
+        <button type="submit">Enviar Mensagem</button>
+    </form>
+</section>
+
+<footer>
+    © 2025 - Seu Nome | Todos os direitos reservados
+</footer>
+
+</body>
+</html>
